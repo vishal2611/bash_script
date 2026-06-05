@@ -1,0 +1,5 @@
+#!/bin/bash
+read -p "Enter your number 1: " n1
+read -p "Enter your number 2: " n2
+result=$((n1-n2))
+echo "Difference of $n1 and $n2 is: $result"

@@ -1,0 +1,5 @@
+#!/bin/bash
+read -p "Enter first number: " n1
+read -p "Enter second number: " n2
+result=$((n1*n2))
+echo "Product of $n1 and $n2 is : $result"
